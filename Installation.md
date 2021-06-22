@@ -12,3 +12,25 @@ git clone https://github.com/remialban/SuiviCovid.git
 ```bash
 cd SuiviCovid
 ```
+**Etape 3 :** Générer l'image Docker à partir du ```Dockerfile```: 
+```bash
+docker build -t "remialban/suivicovid" .
+```
+_Le point à la fin de la commande est important._
+
+**Etape 4 :** Modifiez le fichier ```docker-compose.yml``` situé à la racine du dossier. Remplacez ```/tmp/data``` par le chemin du dossier vide sur votre ordinateur qui va contenir les données de TypeSense. Si vous êtes sous linux et que vous laissez cette valeur là alors les données ne persisteront pas lors du redémarrage de votre ordinateur.
+```yml
+version: '3'
+services:
+   # ...
+   typesense:
+      # ...
+      volumes:
+         - /tmp/data:/data
+```
+**Etape 5 :** Exécuter l'application avec Docker Compose : 
+```bash
+docker-compose up
+```
+### C'est fini !
+Vous avez plus qu'à vous rendre sur cette url : <http://localhost:8000>
