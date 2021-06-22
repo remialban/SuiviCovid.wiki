@@ -28,9 +28,9 @@ services:
       volumes:
          - /tmp/data:/data
 ```
-**Etape 5 :** Exécuter l'application avec Docker Compose : 
+**Etape 5 :** Exécutez l'application avec Docker Compose : 
 ```bash
 docker-compose up
 ```
 ### C'est fini !
-Vous avez plus qu'à vous rendre sur cette url : <http://localhost:8000>
+Vous n'avez plus qu'à vous rendre sur cette url : <http://localhost:8000>
