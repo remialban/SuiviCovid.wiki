@@ -30,7 +30,7 @@ services:
 ```
 **Etape 5 :** Exécutez l'application avec Docker Compose : 
 ```bash
-docker-compose up
+docker-compose up -d
 ```
 ### C'est fini !
 Vous n'avez plus qu'à vous rendre sur cette url : <http://localhost:8000>
