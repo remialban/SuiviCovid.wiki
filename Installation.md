@@ -34,3 +34,5 @@ docker-compose up
 ```
 ### C'est fini !
 Vous n'avez plus qu'à vous rendre sur cette url : <http://localhost:8000>
+
+_Attention ! Ne supprimez pas le dossier que vous avez cloné au quel cas le conteneur risque de ne pas continuer à fonctionner et risque de ne pas se relancer au redémarrage de votre ordinateur. Au quel cas cela arrive, veuillez redémarrer votre ordinateur et refaire les étapes d'installation._
